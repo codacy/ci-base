@@ -1,4 +1,4 @@
-FROM alpine:3.15.4
+FROM alpine:3.20.10
 
 LABEL maintainer="team@codacy.com"
 
@@ -13,6 +13,8 @@ RUN apk add --no-cache \
 	openssh \
 	tar \
 	wget \
+  libstdc++\
+  libgcc \
     make && \
     rm -rf /var/cache/apk/*
 
